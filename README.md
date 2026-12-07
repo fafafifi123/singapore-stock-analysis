@@ -8,6 +8,9 @@ Each report follows a fixed framework: (1) Quality & Growth Filter — ROE/ROIC 
 
 | Date | Ticker | Company | Verdict | Report |
 |---|---|---|---|---|
+| 2026-12-07 | D05.SI | DBS Group Holdings | Hold (upgrade bias) | [analysis_D05.SI_2026-12-07.md](reports/analysis_D05.SI_2026-12-07.md) |
+| 2026-12-07 | O39.SI | Oversea-Chinese Banking Corporation (OCBC) | Hold | [analysis_O39.SI_2026-12-07.md](reports/analysis_O39.SI_2026-12-07.md) |
+| 2026-12-07 | U11.SI | United Overseas Bank (UOB) | Speculative Buy (full size, add-on filled) | [analysis_U11.SI_2026-12-07.md](reports/analysis_U11.SI_2026-12-07.md) |
 | 2026-11-30 | D05.SI | DBS Group Holdings | Hold | [analysis_D05.SI_2026-11-30.md](reports/analysis_D05.SI_2026-11-30.md) |
 | 2026-11-30 | O39.SI | Oversea-Chinese Banking Corporation (OCBC) | Hold | [analysis_O39.SI_2026-11-30.md](reports/analysis_O39.SI_2026-11-30.md) |
 | 2026-11-30 | U11.SI | United Overseas Bank (UOB) | Speculative Buy (half-size, maintained) | [analysis_U11.SI_2026-11-30.md](reports/analysis_U11.SI_2026-11-30.md) |
